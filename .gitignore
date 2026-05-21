@@ -1,0 +1,33 @@
+# Build artifacts
+*.app/
+build/
+*.o
+*.dylib
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+.swiftpm/
+Package.resolved
+
+# System files
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*~
+
+# Logs and debugging
+*.log
+.vscode/
+
+# Private/sensitive
+.env
+.env.local
+secrets.plist
+credentials.json
+
+# macOS specific
+.Spotlight-V100
+.Trashes
+Thumbs.db
